@@ -1,0 +1,101 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 24px 16px;
+    min-height: 100vh;
+    background: #eaf2ec;
+    color: #17291f;
+    font: 1rem/1.5 system-ui, sans-serif;
+}
+
+.chat {
+    max-width: 680px;
+    margin: 32px auto;
+    overflow: hidden;
+    background: white;
+    border: 1px solid #cbdcd0;
+    border-radius: 20px;
+    box-shadow: 0 16px 40px #173d2220;
+}
+
+header {
+    padding: 24px;
+    background: #174635;
+    color: white;
+}
+
+header h1,
+header p {
+    margin: 0;
+}
+
+#messages {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    height: clamp(220px, 45vh, 420px);
+    overflow-y: auto;
+    padding: 20px;
+}
+
+.message {
+    max-width: 85%;
+    margin: 0;
+    padding: 10px 14px;
+    border-radius: 14px;
+    overflow-wrap: anywhere;
+}
+
+.bot {
+    align-self: flex-start;
+    background: #edf4ee;
+}
+
+.user {
+    align-self: flex-end;
+    background: #174635;
+    color: white;
+}
+
+form {
+    padding: 16px 20px 20px;
+    border-top: 1px solid #dce7de;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.composer {
+    display: flex;
+    gap: 8px;
+}
+
+input,
+button {
+    padding: 10px 12px;
+    border: 1px solid #789284;
+    border-radius: 8px;
+    font: inherit;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+}
+
+button {
+    background: #174635;
+    color: white;
+    cursor: pointer;
+}
+
+button:disabled {
+    opacity: 0.65;
+    cursor: wait;
+}
